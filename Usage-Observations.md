@@ -5,3 +5,6 @@
 
 - Lines look to be off for some reason. Like exactly one cell off. Not sure why that is happening.
   - Oh yeah. This is probably because I added a newline somewhere in the code. Perhaps that should trigger the scroll mode to turn off. Or flash a warning to the user that the lines are now off.
+
+- When encountering a while loop, provide for the option of discarding the loop and just unroll its body. Often I'm just interested in a single invocation of it.
+  - Concretely I have a while loop which polls for as long as it takes for something to finish. When dealing with this code in an interactive setting, I can execute the cells one by one by hand and wait (i.e. be patient). So I don't need the computer to do that. Add a configurable toggle which blows up while loops.
