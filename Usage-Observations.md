@@ -8,3 +8,6 @@
 
 - When encountering a while loop, provide for the option of discarding the loop and just unroll its body. Often I'm just interested in a single invocation of it.
   - Concretely I have a while loop which polls for as long as it takes for something to finish. When dealing with this code in an interactive setting, I can execute the cells one by one by hand and wait (i.e. be patient). So I don't need the computer to do that. Add a configurable toggle which blows up while loops.
+
+- It's a huge pain point to have to set up your own notebook each and every time. Sure we should allow for this ability, but offering a single-command-spin-up-a-jupyter-notebook-server-in-your-current-directory-and-open-a-new-notebook-with-the-same-name-as-your-python-file feature would be nice
+  - Though spinning up a new jupyter notebook server might have issues with determining which kernel to run. Oh well let's just try it.
