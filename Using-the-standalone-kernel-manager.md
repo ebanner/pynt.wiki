@@ -36,7 +36,7 @@ In [1]: dir()
  'quit']
 ```
 
-Now run `example/foo.py`. This script contains the following code.
+Look at the script `example/foo.py`. This script contains the following code.
 
 ```python
 import os
@@ -50,6 +50,13 @@ IPython.start_kernel(user_ns={**locals(), **globals(), **vars()})
 ```
 
 It defines a single variable `EXISTING_KERNEL`, writes a file `.pynt` to your home directory, and starts a IPython kernel which captures all the global and local variables.
+
+Now run it (e.g. via `$ python example/foo.py`). You should get output similar to the following.
+
+```
+To connect another client to this kernel, use:
+    --existing kernel-854.json
+```
 
 Now go back to your notebook and do a **Kernel -> Restart**. Now you should get the following output.
 
