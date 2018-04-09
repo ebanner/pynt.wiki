@@ -8,7 +8,7 @@ jupyter notebook \
 
 Start a new notebook. You should get the following output.
 
-```
+```python
 In [1]: dir()
 
 ['In',
@@ -38,7 +38,7 @@ In [1]: dir()
 
 Now run `example/foo.py`. This script contains the following code.
 
-```
+```python
 import os
 
 import IPython
@@ -53,7 +53,7 @@ It defines a single variable, writes a file `.pynt` to your home directory, and 
 
 Now go back to your notebook and do a `Kernel -> Restart`. Now you should get the following output.
 
-```
+```python
 In [1]: dir()
 
 ['EXISTING_KERNEL',
