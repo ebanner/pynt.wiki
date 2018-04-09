@@ -88,3 +88,14 @@ In [1]: dir()
 ```
 
 Notice the variable `EXISTING_KERNEL` is available. Also the `.pynt` file in your home directory is deleted so the next time you restart a jupyter notebook kernel (e.g. in another notebook) you won't connect to this one.
+
+In your jupyter logging output you should also see something like the following:
+
+```
+[I 11:28:55.196 NotebookApp] Attaching bdd7833f-1196-4dc5-8a45-f46629f0bb1f to an existing kernel...                 
+[I 11:28:55.373 NotebookApp] Latest kernel = /Users/ebanner/Library/Jupyter/runtime/kernel-854.json from dir = /Users
+/ebanner/Library/Jupyter/runtime                                                                                     
+[D 11:28:55.373 NotebookApp] Loading connection file /Users/ebanner/Library/Jupyter/runtime/kernel-854.json 
+```
+
+There are also a bunch of authentication errors, but it doesn't look like these have any effect on the result.
