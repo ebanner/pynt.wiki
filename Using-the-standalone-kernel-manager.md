@@ -51,9 +51,10 @@ IPython.start_kernel(user_ns={**locals(), **globals(), **vars()})
 
 It defines a single variable `EXISTING_KERNEL`, writes a file `.pynt` to your home directory, and starts a IPython kernel which captures all the global and local variables.
 
-Now run it (e.g. via `$ python example/foo.py`). You should get output similar to the following.
+Now run it. You should get output similar to the following.
 
 ```
+$ python example/foo.py
 To connect another client to this kernel, use:
     --existing kernel-854.json
 ```
