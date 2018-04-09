@@ -95,7 +95,7 @@ In [1]: dir()
  'quit']
 ```
 
-Notice the variable `EXISTING_KERNEL` is available. Also some other variables like `exit` and `os` are available. We have successfully connected to the kernel started by `foo.py`.
+Notice the variable `EXISTING_KERNEL` is available. Also some other variables like `IPython` and `os` are available. We have successfully connected to the kernel started by `foo.py`.
 
 Additionally the `.pynt` file in your home directory is deleted. This is so the next time you restart a jupyter notebook kernel (e.g. in another notebook) you won't connect to this one.
 
