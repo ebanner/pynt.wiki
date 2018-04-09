@@ -87,4 +87,4 @@ In [1]: dir()
  'quit']
 ```
 
-Notice the variable `EXISTING_KERNEL` is available.
+Notice the variable `EXISTING_KERNEL` is available. Also the `.pynt` file in your home directory is deleted so the next time you restart a jupyter notebook kernel (e.g. in another notebook) you won't connect to this one.
