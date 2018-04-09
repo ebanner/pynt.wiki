@@ -6,4 +6,85 @@ jupyter notebook \
   --Session.key='b""'
 ```
 
-The next time you do a kernel restart 
+Start a new notebook. You should get the following output.
+
+```
+In [1]: dir()
+
+['In',
+ 'Out',
+ '_',
+ '__',
+ '___',
+ '__builtin__',
+ '__builtins__',
+ '__doc__',
+ '__loader__',
+ '__name__',
+ '__package__',
+ '__spec__',
+ '_dh',
+ '_i',
+ '_i1',
+ '_ih',
+ '_ii',
+ '_iii',
+ '_oh',
+ '_sh',
+ 'exit',
+ 'get_ipython',
+ 'quit']
+```
+
+Now run `example/foo.py`. This script contains the following code.
+
+```
+import os
+
+import IPython
+
+EXISTING_KERNEL = True
+
+open(f'{os.environ["HOME"]}/.pynt', 'a').close()
+IPython.start_kernel(user_ns={**locals(), **globals(), **vars()})
+```
+
+It defines a single variable, writes a file `.pynt` to your home directory, and starts a IPython kernel which captures all the global and local variables.
+
+Now go back to your notebook and do a `Kernel -> Restart`. Now you should get the following output.
+
+```
+In [1]: dir()
+
+['EXISTING_KERNEL',
+ 'IPython',
+ 'In',
+ 'Out',
+ '_',
+ '__',
+ '___',
+ '__annotations__',
+ '__builtin__',
+ '__builtins__',
+ '__cached__',
+ '__doc__',
+ '__file__',
+ '__loader__',
+ '__name__',
+ '__package__',
+ '__spec__',
+ '_dh',
+ '_i',
+ '_i1',
+ '_ih',
+ '_ii',
+ '_iii',
+ '_oh',
+ '_sh',
+ 'exit',
+ 'get_ipython',
+ 'os',
+ 'quit']
+```
+
+Notice the variable `EXISTING_KERNEL` is available.
