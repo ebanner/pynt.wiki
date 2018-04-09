@@ -49,9 +49,9 @@ open(f'{os.environ["HOME"]}/.pynt', 'a').close()
 IPython.start_kernel(user_ns={**locals(), **globals(), **vars()})
 ```
 
-It defines a single variable, writes a file `.pynt` to your home directory, and starts a IPython kernel which captures all the global and local variables.
+It defines a single variable `EXISTING_KERNEL`, writes a file `.pynt` to your home directory, and starts a IPython kernel which captures all the global and local variables.
 
-Now go back to your notebook and do a `Kernel -> Restart`. Now you should get the following output.
+Now go back to your notebook and do a **Kernel -> Restart**. Now you should get the following output.
 
 ```python
 In [1]: dir()
