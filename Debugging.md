@@ -1,4 +1,4 @@
-Inevitably you will run into an error in pynt. If you want to figure out for yourself what the problem is then I hope this material will guide you. Along the way you might learn something about debugging emacs packages in general.
+Inevitably you will run into an error in pynt. If you want to figure out for yourself what the problem is then I hope this material will guide you.
 
 ## First line of defense: Logging
 
