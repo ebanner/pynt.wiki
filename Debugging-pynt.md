@@ -12,7 +12,7 @@ This will enable pynt logging as well as EIN logging.
 
 Open the `*Messages*`, `*ein:log-all*` and `*ein:jupyter-server*` buffers and then run do the thing that causes the bug. pynt logging goes to the first buffer, EIN logging goes to the second buffer, and jupyter notebook server output goes to the last buffer.
 
-[Imgur](https://i.imgur.com/PfvVLPu.png)
+![Imgur](https://i.imgur.com/PfvVLPu.png)
 
 pynt logging statements currently go to the `*Messages*` buffer while the EIN logging messages go to the `*ein:log-all*` and `*ein:jupyter-server*` buffers.
 
