@@ -14,7 +14,7 @@ Open the `*Messages*`, `*ein:log-all*` and `*ein:jupyter-server*` buffers and th
 
 ![Imgur](https://i.imgur.com/PfvVLPu.png)
 
-# Second line of defense: Debugging
+## Second line of defense: Debugging
 
 If you can't discern the problem from logs then you can use the emacs debugger. Here are the steps you would go through for that.
 
